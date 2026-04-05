@@ -1,0 +1,14 @@
+com\mvc\dao\LibroDAO.class
+com\mvc\dao\UsuarioDAO.class
+com\mvc\controller\LogoutServlet.class
+com\mvc\controller\PrestamoServlet.class
+com\mvc\controller\LibroServlet.class
+com\mvc\dao\Conexion.class
+com\mvc\service\UsuarioService.class
+com\mvc\service\PrestamoService.class
+com\mvc\dao\PrestamoDAO.class
+com\mvc\model\Libro.class
+com\mvc\model\Prestamo.class
+com\mvc\controller\UsuarioServlet.class
+com\mvc\controller\LoginServlet.class
+com\mvc\model\Usuario.class
